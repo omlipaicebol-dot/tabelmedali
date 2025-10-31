@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Perolehan Medali - Semua Ditengah</title>
+    <style>
+        /* Menggunakan font yang umum untuk dokumen formal */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Gaya Judul */
+        .header-text {
+            font-size: 16pt;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        /* Gaya Tabel Utama */
+        .centered-table {
+            width: 70%; 
+            margin: 20px auto; 
+            /* Border luar bingkai tebal seperti pada gambar */
+            border: 3px double #000; 
+            
+            /* PENTING: Untuk menciptakan kotak-kotak terpisah (space) */
+            border-collapse: separate; 
+            border-spacing: 5px; /* Jarak antar sel, bisa disesuaikan */
+            
+            font-size: 12pt;
+        }
+
+        /* Gaya untuk semua sel (th dan td) */
+        .centered-table th, .centered-table td {
+            /* Border dalam setiap sel */
+            border: 1px solid #000; 
+            padding: 5px 10px; 
+            height: 25px; /* Tinggi minimal sel */
+            
+            /* PENTING: Membuat SEMUA teks berada di tengah */
+            text-align: center; 
+        }
+        
+        /* Gaya Khusus Header */
+        .centered-table thead th {
+            font-weight: bold;
+        }
+
+        /* Header MEDALI (Kolom Utama) */
+        .centered-table thead tr:first-child th[colspan="3"] {
+            font-size: 14pt;
+        }
+        
+        /* Baris Data (untuk Propinsi - teksnya tetap di tengah) */
+        .centered-table tbody td:first-child {
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="header-text">DAFTAR PEROLEHAN MENDALI</div>
+    <div class="header-text">CABANG OLAHRAGA</div>
+
+    <table class="centered-table">
+        <thead>
+            <tr>
+                <th rowspan="2">PROPINSI</th>
+                <th colspan="3">MEDALI</th>
+            </tr>
+            <tr>
+                <th>EMAS</th>
+                <th>PERAK</th>
+                <th>PERUNGGU</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>DKI JAKARTA</td>
+                <td>25</td>
+                <td>12</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>JAWA BARAT</td>
+                <td>15</td>
+                <td>26</td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td>JAWA TIMUR</td>
+                <td>14</td>
+                <td>20</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>JAWA TENGAH</td>
+                <td>13</td>
+                <td>30</td>
+                <td>19</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
